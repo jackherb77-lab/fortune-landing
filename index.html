@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>060 운세상담 | 오늘 마음이 궁금한가요?</title>
+  <meta name="description" content="060 전화로 바로 연결되는 실시간 운세 상담. 회원가입 없이 지금 바로 상담을 시작하세요." />
+  <style>
+    :root{
+      --bg:#FAFAFA;           /* 배경 */
+      --card:#FFFFFF;         /* 카드 배경 */
+      --text:#1F2937;         /* 본문 텍스트 */
+      --muted:#6B7280;        /* 보조 텍스트 */
+      --primary:#C1DADB;      /* 소울링크 톤 참고 Soft Mist Blue */
+      --accent:#E6B8A2;       /* Dusty Rose */
+      --ok:#34D399;           /* 신뢰색 */
+      --shadow:0 10px 30px rgba(0,0,0,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Noto Sans KR", "Helvetica Neue", Arial, "Apple SD Gothic Neo", sans-serif;color:var(--text);}
+    .wrap{max-width:1040px;margin:0 auto;padding:24px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--primary),#F2ECE4);box-shadow:var(--shadow)}
+    .brand h1{font-size:20px;margin:0}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin-top:20px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef7f7;color:#0f766e;font-weight:600;font-size:12px;margin-bottom:14px}
+    h2{font-size:32px;line-height:1.2;margin:6px 0 12px}
+    p.lead{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 16px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .btn{appearance:none;border:none;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:var(--shadow);transition:transform .05s ease}
+    .btn:active{transform:translateY(1px)}
+    .btn-call{background:var(--primary)}
+    .btn-alt{background:#F2ECE4}
+    .cta small{display:block;color:var(--muted);margin-top:8px}
+    .dial{font-size:28px;font-weight:800;letter-spacing:.5px}
+    .illus{min-height:280px;background:linear-gradient(135deg, #F7FBFB, #FFFFFF);border-radius:var(--radius);position:relative;overflow:hidden;border:1px solid #eef2f7}
+    .bubble{position:absolute;border-radius:50%;filter:blur(0.2px);opacity:.6}
+    .bubble.b1{width:160px;height:160px;background:var(--primary);top:-30px;right:-20px}
+    .bubble.b2{width:260px;height:260px;background:#F2ECE4;bottom:-80px;left:-40px}
+    .bubble.b3{width:120px;height:120px;background:var(--accent);bottom:40px;right:50px;opacity:.35}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .feature h3{margin:6px 0 8px;font-size:18px}
+    .muted{color:var(--muted)}
+
+    .plans{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+    .plan{display:flex;align-items:center;justify-content:space-between;padding:14px;border-radius:12px;background:#f7faf9}
+
+    .how{margin-top:34px}
+    ol.steps{padding-left:18px;line-height:1.8;color:#374151}
+
+    footer{margin:36px 0 12px;color:#6b7280;font-size:12px}
+    .legal{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .legal{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>오늘의 운세 상담</h1>
+      </div>
+      <nav class="muted">회원가입 없이 즉시 연결</nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <span class="badge">060 전화 즉시 연결</span>
+        <h2>지금 바로, 내 마음이 궁금하다면</h2>
+        <p class="lead">연애 · 재물 · 진로 · 속마음까지. 상담사가 바로 연결됩니다. 통화료는 <b>30초 1,300원</b>(부가세 별도)입니다.</p>
+        <div class="cta">
+          <!-- 실제 번호로 교체하세요 -->
+          <a class="btn btn-call" href="tel:010-2387-7251" aria-label="060 전화 연결">
+            ☎ 전화 연결하기
+          </a>
+          <a class="btn btn-alt" href="#how">이용 방법</a>
+        </div>
+        <small class="muted">일부 단말/통신사 정책에 따라 060 발신이 제한될 수 있습니다.</small>
+        <div style="margin-top:14px" class="dial">060-123-4567</div>
+        <div class="plans">
+          <div class="plan"><span>1번 · 연애운</span><span class="muted">상담사 A 대기</span></div>
+          <div class="plan"><span>2번 · 재물운</span><span class="muted">상담사 B 대기</span></div>
+          <div class="plan"><span>3번 · 종합운</span><span class="muted">상담사 C 대기</span></div>
+        </div>
+      </div>
+      <div class="illus card" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card feature">
+        <h3>회원가입 없이</h3>
+        <p class="muted">전화만 걸면 바로 연결됩니다. 복잡한 결제 없이 통신요금으로 합산 청구.</p>
+      </div>
+      <div class="card feature">
+        <h3>검증된 상담사</h3>
+        <p class="muted">최소 3단계 심사와 교육을 통과한 상담사만 연결합니다.</p>
+      </div>
+      <div class="card feature">
+        <h3>투명한 과금</h3>
+        <p class="muted">30초 1,300원(부가세 별도). 통화 중에도 ARS에서 요금 안내를 반복 고지합니다.</p>
+      </div>
+    </section>
+
+    <section id="how" class="how card">
+      <h3>이용 방법</h3>
+      <ol class="steps">
+        <li><b>060-123-4567</b>로 전화합니다.</li>
+        <li>ARS에서 원하는 상담 분야(1. 연애 / 2. 재물 / 3. 종합)를 선택합니다.</li>
+        <li>상담사와 바로 연결되어 상담이 진행됩니다. 통화시간에 따라 요금이 부과됩니다.</li>
+      </ol>
+    </section>
+
+    <section class="legal">
+      <div class="card">
+        <h3>요금 및 유의사항</h3>
+        <p class="muted">30초 1,300원(부가세 별도). 일부 요금제는 060 이용 제한이 있을 수 있으며, 미성년자 과금 방지를 위해 보호자 동의를 권장합니다.</p>
+      </div>
+      <div class="card">
+        <h3>개인정보·상담 정책</h3>
+        <p class="muted">상담 중 개인정보 교환 및 오프라인 거래(부적·굿 등)는 금지됩니다. 녹취는 품질관리 목적에서만 사용됩니다.</p>
+      </div>
+    </section>
+
+    <footer class="wrap">
+      <div class="muted">© 2025 오늘의 운세 상담. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <!-- 간단한 ARS 시뮬레이션(데모용): 실제 060 시스템과는 무관 -->
+  <script>
+    // 필요 시 추적/팝업 등 가벼운 스크립트를 여기에 추가하세요.
+  </script>
+</body>
+</html>
